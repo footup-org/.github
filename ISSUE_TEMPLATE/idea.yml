@@ -1,0 +1,18 @@
+name: Suggest an idea
+description: A suggestion to improve the app
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ Never post your phone number or any other personal data."
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is useful
+    validations:
+      required: true
